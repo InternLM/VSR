@@ -81,6 +81,7 @@ python eval_api.py \
   author={Li, Jinsong and Dong, Xiaoyi and Zang, Yuhang and Cao, Yuhang and Wang, Jiaqi and Lin, Dahua},
   booktitle={International Conference on Learning Representations},
   volume={2026},
+  pages={85499--85522},
   year={2026}
 }
 ```
