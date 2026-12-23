@@ -76,10 +76,11 @@ python eval_api.py \
 ## 📎 Citation
 
 ```bibtex
-@article{li2026visual,
+@inproceedings{li2026visual,
   title={Visual self-refine: A pixel-guided paradigm for accurate chart parsing},
   author={Li, Jinsong and Dong, Xiaoyi and Zang, Yuhang and Cao, Yuhang and Wang, Jiaqi and Lin, Dahua},
-  journal={arXiv preprint arXiv:2602.16455},
+  booktitle={International Conference on Learning Representations},
+  volume={2026},
   year={2026}
 }
 ```
